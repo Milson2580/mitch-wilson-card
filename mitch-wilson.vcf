@@ -1,0 +1,13 @@
+BEGIN:VCARD
+VERSION:3.0
+N:Wilson;Mitch;;;
+FN:Mitch Wilson
+ORG:Fortescue;Decarbonisation
+TITLE:Operational Readiness Manager
+TEL;TYPE=CELL:+61428949814
+EMAIL;TYPE=WORK:mitch.wilson@fortescue.com
+URL:https://fortescue.com
+URL;TYPE=LinkedIn:https://www.linkedin.com/in/mitch-wilson-2944744b
+ADR;TYPE=WORK:;;Eliwana;;;;Australia
+NOTE:Decarbonisation
+END:VCARD

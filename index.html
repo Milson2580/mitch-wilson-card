@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mitch Wilson | Fortescue</title>
+  <meta name="description" content="Digital business card for Mitch Wilson, Operational Readiness Manager, Fortescue Decarbonisation.">
+  <style>
+    :root {
+      --fortescue-blue: #001D44;
+      --future-green: #00FF00;
+      --white: #FFFFFF;
+      --light-grey: #E6E6E6;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Arial, Roboto, sans-serif;
+      background: var(--fortescue-blue);
+      color: var(--white);
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    .card {
+      width: min(100%, 440px);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 28px;
+      padding: 28px;
+      background: linear-gradient(145deg, rgba(255,255,255,0.08), rgba(255,255,255,0.02));
+      box-shadow: 0 20px 60px rgba(0,0,0,0.35);
+    }
+    .accent {
+      width: 52px;
+      height: 8px;
+      border-radius: 99px;
+      background: var(--future-green);
+      margin-bottom: 28px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 34px;
+      line-height: 1.05;
+      letter-spacing: -0.02em;
+    }
+    .role {
+      margin: 12px 0 4px;
+      font-size: 18px;
+      line-height: 1.35;
+      color: var(--light-grey);
+    }
+    .team {
+      margin: 0 0 28px;
+      font-size: 16px;
+      color: var(--light-grey);
+    }
+    .company {
+      font-weight: 700;
+      color: var(--white);
+    }
+    .actions {
+      display: grid;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    a.button {
+      display: block;
+      text-decoration: none;
+      color: var(--fortescue-blue);
+      background: var(--future-green);
+      font-weight: 700;
+      text-align: center;
+      border-radius: 14px;
+      padding: 14px 16px;
+    }
+    a.secondary {
+      color: var(--white);
+      background: transparent;
+      border: 1px solid rgba(255,255,255,0.35);
+    }
+    .details {
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+      font-size: 15px;
+      color: var(--light-grey);
+    }
+    .details a { color: var(--white); }
+    .footer {
+      margin-top: 28px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.7);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="accent" aria-hidden="true"></div>
+    <h1>Mitch Wilson</h1>
+    <p class="role">Operational Readiness Manager</p>
+    <p class="team"><span class="company">Fortescue</span> · Decarbonisation · Eliwana</p>
+
+    <div class="actions">
+      <a class="button" href="mitch-wilson.vcf" download>Save contact</a>
+      <a class="button secondary" href="tel:+61428949814">Call Mitch</a>
+      <a class="button secondary" href="mailto:mitch.wilson@fortescue.com">Email Mitch</a>
+      <a class="button secondary" href="https://www.linkedin.com/in/mitch-wilson-2944744b">LinkedIn</a>
+    </div>
+
+    <section class="details">
+      <div>Mobile: <a href="tel:+61428949814">0428 949 814</a></div>
+      <div>Email: <a href="mailto:mitch.wilson@fortescue.com">mitch.wilson@fortescue.com</a></div>
+      <div>Website: <a href="https://fortescue.com">fortescue.com</a></div>
+    </section>
+
+    <div class="footer"></div>
+  </main>
+</body>
+</html>
